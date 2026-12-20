@@ -115,3 +115,7 @@ you — retrieve them manually into their `checkpoints/vae/<family>/`
 directories at the declared revision. `minimax_h3_image` is registered and
 named but `enabled = false`: its `clip_length = 17` puts `T=1` outside the
 documented regime, so it fails loudly rather than guessing.
+
+## License
+
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE).

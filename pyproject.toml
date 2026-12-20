@@ -3,6 +3,8 @@ name = "image-humanizer"
 version = "0.1.0"
 description = "Learn to invert VAE reconstruction artifacts (watermarks) in pixel space"
 requires-python = ">=3.12"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 dependencies = [
     "torch>=2.6",
     "torchvision>=0.21",
